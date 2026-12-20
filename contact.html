@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Patina & Provenance</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-title">Patina &amp; Provenance</span>
+        <span class="brand-tagline">Curated Objects Across Centuries</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="catalog.html">Catalog</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html" class="is-active">Contact</a></li>
+        </ul>
+      </nav>
+
+      <a href="#bag-drawer" class="cart-trigger" aria-label="Open reservation bag">
+        Bag (Selected)
+      </a>
+    </div>
+  </header>
+  <main id="top">
+    <section class="inquiry-section" aria-labelledby="contact-heading">
+      <div class="container inquiry-grid">
+        <div>
+          <p class="eyebrow">Appointments &amp; Dossiers</p>
+          <h1 id="contact-heading">Private Viewings &amp; Inquiries</h1>
+          <p>
+            Need high-resolution macro photographs, shipping crating quotes, or appraisal notes?
+            Submit a dossier request using the form.
+          </p>
+          <aside class="hero-note">
+            <h2>Gallery Hours</h2>
+            <p>Tuesday – Saturday, 10:00 – 18:00 &bull; Private appointments available.</p>
+          </aside>
+        </div>
+
+        <form action="contact.html" method="get" class="inquiry-form">
+          <div class="field">
+            <label for="inquiry-name">Your Name</label>
+            <input type="text" id="inquiry-name" name="name" required />
+          </div>
+          <div class="field">
+            <label for="inquiry-email">Email Address</label>
+            <input type="email" id="inquiry-email" name="email" required />
+          </div>
+          <div class="field">
+            <label for="inquiry-lot">Lot Number or Question</label>
+            <textarea id="inquiry-lot" name="message" rows="4" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Send Inquiry</button>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Patina &amp; Provenance. All rights reserved.</p>
+      <p>Conservation-backed shipping worldwide.</p>
+    </div>
+  </footer>
+  <aside id="bag-drawer" class="bag-drawer" aria-label="Reservation bag">
+    <div class="bag-panel">
+      <div class="modal-header">
+        <h2>Reservation Bag</h2>
+        <a href="#top" class="close-link" aria-label="Close bag">&times;</a>
+      </div>
+      <div class="modal-body">
+        <p>
+          Any lot with <strong>Reserve</strong> checked on the Catalog page is marked for your
+          review. Head over to the Contact page to request a dossier or reservation hold.
+        </p>
+        <a href="contact.html" class="btn btn-primary full-width">Go to Contact Page</a>
+      </div>
+    </div>
+  </aside>
+</body>
+</html>

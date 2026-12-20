@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Catalog — Patina & Provenance</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-title">Patina &amp; Provenance</span>
+        <span class="brand-tagline">Curated Objects Across Centuries</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="catalog.html" class="is-active">Catalog</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <a href="#bag-drawer" class="cart-trigger" aria-label="Open reservation bag">
+        Bag (Selected)
+      </a>
+    </div>
+  </header>
+  <main id="top">
+    <section id="catalog" class="catalog-section" aria-labelledby="catalog-heading">
+      <div class="container">
+        <div class="catalog-header">
+          <div>
+            <p class="eyebrow">Main Collection</p>
+            <h1 id="catalog-heading">Curated Catalog</h1>
+            <p class="results-summary">Pure HTML &amp; CSS radio filtering (zero JavaScript)</p>
+          </div>
+        </div>
+
+        <input type="radio" name="category-filter" id="filter-all" class="filter-radio" checked />
+        <input type="radio" name="category-filter" id="filter-antiquities" class="filter-radio" />
+        <input type="radio" name="category-filter" id="filter-antiques" class="filter-radio" />
+        <input type="radio" name="category-filter" id="filter-vintage" class="filter-radio" />
+
+        <div class="category-bar" role="group" aria-label="Filter by category">
+          <label for="filter-all" class="chip">All Items</label>
+          <label for="filter-antiquities" class="chip">Antiquities</label>
+          <label for="filter-antiques" class="chip">Antiques</label>
+          <label for="filter-vintage" class="chip">Vintage</label>
+        </div>
+
+        <div class="catalog-grid">
+          <article class="item-card cat-antiquities">
+            <figure class="item-figure">
+              <img
+                src="https://images.unsplash.com/photo-1582555172866-f73bb12a2ab3?auto=format&amp;fit=crop&amp;w=800&amp;q=80"
+                alt="Attic Black-Figure Lekythos (c. 480 BCE)"
+                loading="lazy"
+              />
+            </figure>
+            <div class="item-body">
+              <div class="item-meta">Antiquities &bull; c. 480 BCE</div>
+              <h2 class="item-title">Attic Black-Figure Lekythos</h2>
+              <p class="item-desc">Slender oil vessel with palmette shoulder ornament and warm ochre slip.</p>
+              <div class="item-footer">
+                <span class="item-price">$2,850</span>
+                <div class="item-actions">
+                  <a href="#lot-104-details" class="btn btn-secondary btn-sm">Details</a>
+                  <label class="reserve-toggle">
+                    <input type="checkbox" name="reserve-lot" value="LOT-104" />
+                    <span>Reserve</span>
+                  </label>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="item-card cat-antiques">
+            <figure class="item-figure">
+              <img
+                src="https://images.unsplash.com/photo-1509048191080-d2984badc1b2?auto=format&amp;fit=crop&amp;w=800&amp;q=80"
+                alt="Georgian Mahogany Bracket Clock (c. 1785)"
+                loading="lazy"
+              />
+            </figure>
+            <div class="item-body">
+              <div class="item-meta">Antiques &bull; c. 1785</div>
+              <h2 class="item-title">Georgian Mahogany Bracket Clock</h2>
+              <p class="item-desc">Bell-top case with engraved backplate and original key.</p>
+              <div class="item-footer">
+                <span class="item-price">$4,200</span>
+                <div class="item-actions">
+                  <a href="#lot-219-details" class="btn btn-secondary btn-sm">Details</a>
+                  <label class="reserve-toggle">
+                    <input type="checkbox" name="reserve-lot" value="LOT-219" />
+                    <span>Reserve</span>
+                  </label>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="item-card cat-vintage">
+            <figure class="item-figure">
+              <img
+                src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&amp;fit=crop&amp;w=800&amp;q=80"
+                alt="Murano Sommerso Decanter Set (c. 1962)"
+                loading="lazy"
+              />
+            </figure>
+            <div class="item-body">
+              <div class="item-meta">Vintage &bull; c. 1962</div>
+              <h2 class="item-title">Murano Sommerso Decanter Set</h2>
+              <p class="item-desc">Amber-cased glass decanter accompanied by four matching tumblers.</p>
+              <div class="item-footer">
+                <span class="item-price">$640</span>
+                <div class="item-actions">
+                  <a href="#lot-308-details" class="btn btn-secondary btn-sm">Details</a>
+                  <label class="reserve-toggle">
+                    <input type="checkbox" name="reserve-lot" value="LOT-308" />
+                    <span>Reserve</span>
+                  </label>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="item-card cat-antiquities">
+            <figure class="item-figure">
+              <img
+                src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&amp;fit=crop&amp;w=800&amp;q=80"
+                alt="Roman Bronze Fibula &amp; Seal Ring (1st–2nd Century CE)"
+                loading="lazy"
+              />
+            </figure>
+            <div class="item-body">
+              <div class="item-meta">Antiquities &bull; 1st–2nd Century CE</div>
+              <h2 class="item-title">Roman Bronze Fibula &amp; Seal Ring</h2>
+              <p class="item-desc">Bow-form brooch paired with an engraved intaglio ring from an estate archive.</p>
+              <div class="item-footer">
+                <span class="item-price">$920</span>
+                <div class="item-actions">
+                  <a href="#lot-112-details" class="btn btn-secondary btn-sm">Details</a>
+                  <label class="reserve-toggle">
+                    <input type="checkbox" name="reserve-lot" value="LOT-112" />
+                    <span>Reserve</span>
+                  </label>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="item-card cat-antiques">
+            <figure class="item-figure">
+              <img
+                src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&amp;fit=crop&amp;w=800&amp;q=80"
+                alt="Biedermeier Birch Writing Desk (c. 1835)"
+                loading="lazy"
+              />
+            </figure>
+            <div class="item-body">
+              <div class="item-meta">Antiques &bull; c. 1835</div>
+              <h2 class="item-title">Biedermeier Birch Writing Desk</h2>
+              <p class="item-desc">Architectural proportions with three frieze drawers and turned columns.</p>
+              <div class="item-footer">
+                <span class="item-price">$3,650</span>
+                <div class="item-actions">
+                  <a href="#lot-245-details" class="btn btn-secondary btn-sm">Details</a>
+                  <label class="reserve-toggle">
+                    <input type="checkbox" name="reserve-lot" value="LOT-245" />
+                    <span>Reserve</span>
+                  </label>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="item-card cat-vintage">
+            <figure class="item-figure">
+              <img
+                src="https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&amp;fit=crop&amp;w=800&amp;q=80"
+                alt="Brutalist Brass Table Lamp (c. 1974)"
+                loading="lazy"
+              />
+            </figure>
+            <div class="item-body">
+              <div class="item-meta">Vintage &bull; c. 1974</div>
+              <h2 class="item-title">Brutalist Brass Table Lamp</h2>
+              <p class="item-desc">Sculpted relief column casting warm directional light.</p>
+              <div class="item-footer">
+                <span class="item-price">$790</span>
+                <div class="item-actions">
+                  <a href="#lot-351-details" class="btn btn-secondary btn-sm">Details</a>
+                  <label class="reserve-toggle">
+                    <input type="checkbox" name="reserve-lot" value="LOT-351" />
+                    <span>Reserve</span>
+                  </label>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <aside id="lot-104-details" class="detail-modal" aria-label="Lot 104 details">
+      <div class="modal-card">
+        <div class="modal-header">
+          <h2>Attic Black-Figure Lekythos</h2>
+          <a href="#catalog" class="close-link" aria-label="Close details">&times;</a>
+        </div>
+        <div class="modal-body">
+          <p>Slender oil vessel with palmette shoulder ornament and warm ochre slip.</p>
+          <ul class="detail-specs">
+            <li><strong>Lot Number:</strong> LOT-104</li>
+            <li><strong>Origin:</strong> Athens, Greece</li>
+            <li><strong>Materials:</strong> Terracotta</li>
+            <li><strong>Condition:</strong> Intact body; minor mineral accretion</li>
+            <li><strong>Asking Price:</strong> $2,850</li>
+          </ul>
+          <a href="#catalog" class="btn btn-primary">Back to Catalog</a>
+        </div>
+      </div>
+    </aside>
+
+    <aside id="lot-219-details" class="detail-modal" aria-label="Lot 219 details">
+      <div class="modal-card">
+        <div class="modal-header">
+          <h2>Georgian Mahogany Bracket Clock</h2>
+          <a href="#catalog" class="close-link" aria-label="Close details">&times;</a>
+        </div>
+        <div class="modal-body">
+          <p>Bell-top case with engraved backplate and original key.</p>
+          <ul class="detail-specs">
+            <li><strong>Lot Number:</strong> LOT-219</li>
+            <li><strong>Origin:</strong> London, England</li>
+            <li><strong>Materials:</strong> Mahogany, brass, enamel</li>
+            <li><strong>Condition:</strong> Serviced fusee movement; keeps time</li>
+            <li><strong>Asking Price:</strong> $4,200</li>
+          </ul>
+          <a href="#catalog" class="btn btn-primary">Back to Catalog</a>
+        </div>
+      </div>
+    </aside>
+
+    <aside id="lot-308-details" class="detail-modal" aria-label="Lot 308 details">
+      <div class="modal-card">
+        <div class="modal-header">
+          <h2>Murano Sommerso Decanter Set</h2>
+          <a href="#catalog" class="close-link" aria-label="Close details">&times;</a>
+        </div>
+        <div class="modal-body">
+          <p>Amber-cased glass decanter accompanied by four matching tumblers.</p>
+          <ul class="detail-specs">
+            <li><strong>Lot Number:</strong> LOT-308</li>
+            <li><strong>Origin:</strong> Venice, Italy</li>
+            <li><strong>Materials:</strong> Blown glass</li>
+            <li><strong>Condition:</strong> No chips; light shelf wear on base</li>
+            <li><strong>Asking Price:</strong> $640</li>
+          </ul>
+          <a href="#catalog" class="btn btn-primary">Back to Catalog</a>
+        </div>
+      </div>
+    </aside>
+
+    <aside id="lot-112-details" class="detail-modal" aria-label="Lot 112 details">
+      <div class="modal-card">
+        <div class="modal-header">
+          <h2>Roman Bronze Fibula &amp; Seal Ring</h2>
+          <a href="#catalog" class="close-link" aria-label="Close details">&times;</a>
+        </div>
+        <div class="modal-body">
+          <p>Bow-form brooch paired with an engraved intaglio ring from an estate archive.</p>
+          <ul class="detail-specs">
+            <li><strong>Lot Number:</strong> LOT-112</li>
+            <li><strong>Origin:</strong> Eastern Mediterranean</li>
+            <li><strong>Materials:</strong> Patina bronze</li>
+            <li><strong>Condition:</strong> Stable verdigris patina; documented</li>
+            <li><strong>Asking Price:</strong> $920</li>
+          </ul>
+          <a href="#catalog" class="btn btn-primary">Back to Catalog</a>
+        </div>
+      </div>
+    </aside>
+
+    <aside id="lot-245-details" class="detail-modal" aria-label="Lot 245 details">
+      <div class="modal-card">
+        <div class="modal-header">
+          <h2>Biedermeier Birch Writing Desk</h2>
+          <a href="#catalog" class="close-link" aria-label="Close details">&times;</a>
+        </div>
+        <div class="modal-body">
+          <p>Architectural proportions with three frieze drawers and turned columns.</p>
+          <ul class="detail-specs">
+            <li><strong>Lot Number:</strong> LOT-245</li>
+            <li><strong>Origin:</strong> Vienna, Austria</li>
+            <li><strong>Materials:</strong> Flame birch, ebonized trim</li>
+            <li><strong>Condition:</strong> Restored French polish; drawers run true</li>
+            <li><strong>Asking Price:</strong> $3,650</li>
+          </ul>
+          <a href="#catalog" class="btn btn-primary">Back to Catalog</a>
+        </div>
+      </div>
+    </aside>
+
+    <aside id="lot-351-details" class="detail-modal" aria-label="Lot 351 details">
+      <div class="modal-card">
+        <div class="modal-header">
+          <h2>Brutalist Brass Table Lamp</h2>
+          <a href="#catalog" class="close-link" aria-label="Close details">&times;</a>
+        </div>
+        <div class="modal-body">
+          <p>Sculpted relief column casting warm directional light.</p>
+          <ul class="detail-specs">
+            <li><strong>Lot Number:</strong> LOT-351</li>
+            <li><strong>Origin:</strong> Brussels, Belgium</li>
+            <li><strong>Materials:</strong> Cast brass, linen shade</li>
+            <li><strong>Condition:</strong> Rewired to modern standard; patinated</li>
+            <li><strong>Asking Price:</strong> $790</li>
+          </ul>
+          <a href="#catalog" class="btn btn-primary">Back to Catalog</a>
+        </div>
+      </div>
+    </aside>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Patina &amp; Provenance. All rights reserved.</p>
+      <p>Conservation-backed shipping worldwide.</p>
+    </div>
+  </footer>
+  <aside id="bag-drawer" class="bag-drawer" aria-label="Reservation bag">
+    <div class="bag-panel">
+      <div class="modal-header">
+        <h2>Reservation Bag</h2>
+        <a href="#top" class="close-link" aria-label="Close bag">&times;</a>
+      </div>
+      <div class="modal-body">
+        <p>
+          Any lot with <strong>Reserve</strong> checked on the Catalog page is marked for your
+          review. Head over to the Contact page to request a dossier or reservation hold.
+        </p>
+        <a href="contact.html" class="btn btn-primary full-width">Go to Contact Page</a>
+      </div>
+    </div>
+  </aside>
+</body>
+</html>
